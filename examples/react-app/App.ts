@@ -15,7 +15,7 @@ function Checkout(): ReturnType<typeof createElement> {
 export function App(props: { bootstrap: Bootstrap; signedContext: string }): ReturnType<typeof createElement> {
   return createElement(
     LatchProvider,
-    { clientKey: "cli-dev-…", baseUrl: "https://latch-edge-dev.inkress.com", context: { targetingKey: "user-42", plan: "pro" }, signedContext: props.signedContext, bootstrap: props.bootstrap },
+    { clientKey: "cli-dev-…", baseUrl: "https://edge.staging.latchit.dev", context: { targetingKey: "user-42", plan: "pro" }, signedContext: props.signedContext, bootstrap: props.bootstrap },
     createElement(Checkout),
   );
 }

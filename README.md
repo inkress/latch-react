@@ -2,7 +2,7 @@
 
 Latch React bindings: a provider and hooks over @latch/js.
 
-[Latch](https://latch.inkress.com) is feature flags you can hand to the whole team.
+[Latch](https://latchit.dev) is feature flags you can hand to the whole team.
 
 ## Install
 
